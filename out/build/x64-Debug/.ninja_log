@@ -1,0 +1,23 @@
+# ninja log v6
+2	74	7785300983583989	CMakeFiles/HWDB.dir/source/main.cpp.obj.ddi	a85210ab0d32f0c6
+75	105	7785300984569103	CMakeFiles/HWDB.dir/CXX.dd	58f32c10dfab3afe
+75	105	7785300984569103	C:/Users/main/Documents/GitHub/HWDB/out/build/x64-Debug/CMakeFiles/HWDB.dir/CXXModules.json	58f32c10dfab3afe
+75	105	7785300984569103	CMakeFiles/HWDB.dir/source/main.cpp.obj.modmap	58f32c10dfab3afe
+109	732	7785300984644143	CMakeFiles/HWDB.dir/source/main.cpp.obj	570f01cfe896d14c
+733	904	7785300990886116	HWDB.exe	17946931d1c3bde1
+13	88	7785301377061511	CMakeFiles/HWDB.dir/source/main.cpp.obj.ddi	a85210ab0d32f0c6
+89	113	7785301377813408	CMakeFiles/HWDB.dir/CXX.dd	58f32c10dfab3afe
+89	113	7785301377813408	C:/Users/main/Documents/GitHub/HWDB/out/build/x64-Debug/CMakeFiles/HWDB.dir/CXXModules.json	58f32c10dfab3afe
+89	113	7785301377813408	CMakeFiles/HWDB.dir/source/main.cpp.obj.modmap	58f32c10dfab3afe
+115	476	7785301378081921	CMakeFiles/HWDB.dir/source/main.cpp.obj	570f01cfe896d14c
+476	563	7785301381691336	HWDB.exe	17946931d1c3bde1
+14	112	7785328413607693	CMakeFiles/HWDB.dir/source/main.cpp.obj.ddi	a85210ab0d32f0c6
+113	133	7785328414597788	CMakeFiles/HWDB.dir/CXX.dd	58f32c10dfab3afe
+113	133	7785328414597788	C:/Users/main/Documents/GitHub/HWDB/out/build/x64-Debug/CMakeFiles/HWDB.dir/CXXModules.json	58f32c10dfab3afe
+113	133	7785328414597788	CMakeFiles/HWDB.dir/source/main.cpp.obj.modmap	58f32c10dfab3afe
+12	108	7785328789662508	CMakeFiles/HWDB.dir/source/main.cpp.obj.ddi	a85210ab0d32f0c6
+109	129	7785328790627625	CMakeFiles/HWDB.dir/CXX.dd	58f32c10dfab3afe
+109	129	7785328790627625	C:/Users/main/Documents/GitHub/HWDB/out/build/x64-Debug/CMakeFiles/HWDB.dir/CXXModules.json	58f32c10dfab3afe
+109	129	7785328790627625	CMakeFiles/HWDB.dir/source/main.cpp.obj.modmap	58f32c10dfab3afe
+130	1020	7785328790847853	CMakeFiles/HWDB.dir/source/main.cpp.obj	570f01cfe896d14c
+1020	1151	7785328799734379	HWDB.exe	17946931d1c3bde1

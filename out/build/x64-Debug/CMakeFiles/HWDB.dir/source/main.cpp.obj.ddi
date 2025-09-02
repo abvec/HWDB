@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CMakeFiles\\HWDB.dir\\source\\main.cpp.obj",
+            "outputs": [
+                "C:\\Users\\main\\Documents\\GitHub\\HWDB\\out\\build\\x64-Debug\\vc140.pdb",
+                "CMakeFiles\\HWDB.dir\\source\\main.cpp.obj.ddi"
+            ],
+            "requires": []
+        }
+    ]
+}
